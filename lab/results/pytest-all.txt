@@ -1,0 +1,42 @@
+============================= test session starts =============================
+platform win32 -- Python 3.13.2, pytest-8.4.2, pluggy-1.7.0 -- C:\\Users\\Admin\\Desktop\\AI th\u1ef1c chi\u1ebfn\\K5-L3L4-Track2-Day18-GiangThaiSon-2A20202603964-Data-Pipelines\\.venv\\Scripts\\python.exe
+cachedir: .pytest_cache
+rootdir: C:\\Users\\Admin\\Desktop\\AI th\u1ef1c chi\u1ebfn\\K5-L3L4-Track2-Day18-GiangThaiSon-2A20202603964-Data-Pipelines
+configfile: lab\config\pytest.ini
+collecting ... collected 33 items
+
+lab/tests/autograder/test_lab.py::test_m1_batch_misses_hard_delete_and_intermediate_state PASSED [  3%]
+lab/tests/autograder/test_lab.py::test_m1_cdc_captures_delete_tombstone_and_intermediate_hops PASSED [  6%]
+lab/tests/autograder/test_lab.py::test_m2_outbox_atomic_commit_writes_both_tables PASSED [  9%]
+lab/tests/autograder/test_lab.py::test_m2_outbox_rolls_back_both_on_failure_preventing_dual_write PASSED [ 12%]
+lab/tests/autograder/test_lab.py::test_m2_outbox_router_keys_by_aggregateid_for_partition_ordering PASSED [ 15%]
+lab/tests/autograder/test_lab.py::test_m3_crash_and_replay_merge_sink_matches_golden_checksum PASSED [ 18%]
+lab/tests/autograder/test_lab.py::test_m3_crash_and_replay_detects_append_sink_corruption PASSED [ 21%]
+lab/tests/autograder/test_lab.py::test_m4_slot_hygiene_alerts_on_wal_growth_and_recovers PASSED [ 24%]
+lab/tests/autograder/test_lab.py::test_m5_schema_backward_accepts_additive_column_with_default PASSED [ 27%]
+lab/tests/autograder/test_lab.py::test_m5_schema_backward_rejects_required_column_without_default_and_type_change PASSED [ 30%]
+lab/tests/test_content_scope.py::test_package_materials_only_use_its_own_lesson_identity PASSED [ 33%]
+lab/tests/test_content_scope.py::test_results_require_only_the_assigned_lab_deliverables PASSED [ 36%]
+lab/tests/test_content_scope.py::test_guide_code_uses_elements_defined_by_its_own_scene PASSED [ 39%]
+lab/tests/test_content_scope.py::test_document_links_and_rendering_assets_stay_inside_this_repository PASSED [ 42%]
+lab/tests/test_content_scope.py::test_dependencies_and_test_configuration_belong_to_this_lab PASSED [ 45%]
+lab/tests/test_edge_cases.py::test_merge_sink_guards_against_stale_lsn_overwrite PASSED [ 48%]
+lab/tests/test_edge_cases.py::test_tombstone_only_batch_does_not_crash_consumer PASSED [ 51%]
+lab/tests/test_edge_cases.py::test_multiple_crashes_still_match_golden_checksum PASSED [ 54%]
+lab/tests/test_edge_cases.py::test_delete_watermark_blocks_stale_and_equal_lsn_resurrection PASSED [ 57%]
+lab/tests/test_edge_cases.py::test_append_control_isolates_replayed_rows PASSED [ 60%]
+lab/tests/test_frozen.py::test_release_frozen_manifest_matches PASSED    [ 63%]
+lab/tests/test_frozen.py::test_changed_protected_file_is_detected[lab/tests/conftest.py] PASSED [ 66%]
+lab/tests/test_frozen.py::test_changed_protected_file_is_detected[lab/tests/autograder/test_lab.py] PASSED [ 69%]
+lab/tests/test_frozen.py::test_changed_protected_file_is_detected[lab/tools/check_frozen.py] PASSED [ 72%]
+lab/tests/test_frozen.py::test_changed_protected_file_is_detected[docs/guide/index.html] PASSED [ 75%]
+lab/tests/test_frozen.py::test_missing_protected_file_is_detected PASSED [ 78%]
+lab/tests/test_frozen.py::test_learner_code_report_and_results_remain_editable PASSED [ 81%]
+lab/tests/test_frozen.py::test_invalid_manifest_is_rejected[missing] PASSED [ 84%]
+lab/tests/test_frozen.py::test_invalid_manifest_is_rejected[malformed] PASSED [ 87%]
+lab/tests/test_frozen.py::test_invalid_manifest_is_rejected[duplicate] PASSED [ 90%]
+lab/tests/test_frozen.py::test_invalid_manifest_is_rejected[unsafe] PASSED [ 93%]
+lab/tests/test_frozen.py::test_invalid_manifest_is_rejected[omitted] PASSED [ 96%]
+lab/tests/test_frozen.py::test_pytest_stops_before_collection_on_changed_engine PASSED [100%]
+
+============================= 33 passed in 3.69s ==============================
